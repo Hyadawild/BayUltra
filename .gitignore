@@ -1,0 +1,27 @@
+# Dependensi
+node_modules/
+
+# Sesi WhatsApp (jangan pernah di-commit)
+auth_session/
+baileys_auth_info/
+
+# Database runtime
+data/*.json
+data/*.tmp
+data/*.corrupt-*
+
+# File sementara
+temp/*
+!temp/.gitkeep
+!data/.gitkeep
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Log & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
