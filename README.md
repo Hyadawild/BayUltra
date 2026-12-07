@@ -1,7 +1,7 @@
-# Baileys Ultra
-
-Bot WhatsApp Multi-Device berbasis **Node.js (ES Modules)** + **`@whiskeysockets/baileys` v7**.
-Dibangun mengikuti `AGENT.md`, `ARCHITECTURE.md`, `TASKS.md`, dan `PLUGIN_GUIDE.md`.
+<div align="center">
+  <h1>Baileys Ultra</h1>
+  <img src="./public/1.jpg" alt="Baileys Ultra Banner" width="100%" />
+</div>
 
 ## Status Implementasi
 
