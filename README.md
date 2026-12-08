@@ -108,6 +108,7 @@ Saat pertama kali dijalankan:
 > `npx youtube-dl-exec --update` atau jalankan ulang `npm install`.
 > `.tiktok` memakai API publik tikwm.com tanpa perlu API key.
 
+
 ## Verifikasi
 
 ```bash
@@ -148,7 +149,7 @@ auth_session/           # Sesi WhatsApp (jangan di-commit)
 
 ## Menambah Command Baru
 
-Ikuti `PLUGIN_GUIDE.md`. Contoh minimal:
+Ikuti `PLUGIN_GUIDE.md`. Contoh Sederhana:
 
 ```javascript
 export default {
