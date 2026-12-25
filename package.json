@@ -27,7 +27,7 @@
     "@hapi/boom": "^9.1.4",
     "@whiskeysockets/baileys": "7.0.0-rc14",
     "acorn": "^8.14.0",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "chokidar": "^4.0.3",
     "dotenv": "^16.4.7",
     "fluent-ffmpeg": "^2.1.3",
